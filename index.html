@@ -1,451 +1,989 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Resume - Achraf</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/iconAch.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v5.15.3/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <link rel="stylesheet" href="css/main.css">
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Rahmouni Achraf</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="..." /> <!--<span class="green_dot">IT</span></span>-->
-            </a>
-            <h1 class="mb-0">
-                Achraf
-                <span class="text-primary">Rahmouni</span>
-            </h1>
-            <div class="subheading mb-5">
-                1600 Route des milles, Aix-en-provence, 13090· (+33)6.58.45.47.98 ·
-                <a href="mailto:achrafe.rahmouni@gmail.com">achrafe.rahmouni@gmail.com</a>
-            </div>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">à propos</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Expérience professionnelle</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Formation</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Compétences</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Centres d'intérêt</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#langues">Langues</a></li>
-                   <!-- <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>-->
-                </ul>
-            </div>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Achraf Rahmouni — Ingénieur Logiciel Senior (.NET / C++ · Métrologie Optique &amp; IoT)</title>
+    <meta
+      name="description"
+      content="Portfolio d'Achraf Rahmouni, Ingénieur Logiciel Senior C#/.NET, C++, Métrologie Optique (STIL Marposs — contributeur PROFILO, Global Industrie Award 2025) et IoT Industriel (Publication IEEE LIRIS)."
+    />
+    <meta name="author" content="Achraf Rahmouni" />
+    <meta name="theme-color" content="#080d1a" />
 
-            <div class="footer" style="color: rgba(255, 255, 255, 0.856); font-size: 0.8rem;"><p>Copyright 2021</p></div>
-            
+    <!-- Open Graph / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Achraf Rahmouni — Ingénieur Logiciel Senior · .NET / C++ · IoT &amp; Métrologie" />
+    <meta
+      property="og:description"
+      content="8+ ans en développement logiciel industriel (C#/.NET, C++, Lua, IoT). Contributeur PROFILO (Global Industrie Award 2025 à Eurexpo Lyon) et auteur IEEE (LIRIS)."
+    />
+    <meta property="og:url" content="https://achrafrahmouni.github.io/portfolio/" />
+    <meta property="og:image" content="https://achrafrahmouni.github.io/portfolio/assets/img/avatar.jpg" />
+
+    <link rel="icon" type="image/x-icon" href="assets/img/iconAch.ico" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body id="top">
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Achraf Rahmouni — Accueil">
+          <span class="brand-mark" aria-hidden="true">AR</span>
+          <span class="brand-text">Achraf Rahmouni</span>
+        </a>
+
+        <nav aria-label="Navigation principale">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#about" class="active" data-i18n="nav.about">À propos</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Distinctions &amp; Projets</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Expériences</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Compétences</a></li>
+            <li><a href="#education" data-i18n="nav.education">Formation</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
         </nav>
-        <!-- Page Content-->
-        <div class="container-fluid p-0">
-            <!-- About-->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1>à propos</h1>
-                    <p class="lead mb-5">Bonjour et bienvenue sur mon portfolio. Je m'appelle Achraf, je suis Ingénieur développeur. 
-                        J'ai travaillé sur plusieurs projets de développement logiciels en .NET (C#/Vb) principalement : Gestion des stocks en logistique, 
-                        lecture des données de capteurs, piloter des actionneurs etc ...
-                        J'ai aussi travaillé sur les systèmes embarqués pour la conception des objets connectés (capteurs, actionneurs) en Python et C++.
-                        Dans mon parcours j'ai travaillé en tant que chercheur pour la préparation de mon doctorat dans le laboratoire du LIRIS à l'université de Lyon.
-                        Le sujet de ma thèse était sur l'IoT et a fait objet d'une publication dans la conférence internationale IoTSMS.
-                        Actuellement, je travaille avec la société STIL depuis Juillet 2022.
 
-                    </p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/achraf-rahmouni-878716b1"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/AchrafRahmouni"><i class="fab fa-github"></i></a>
-                        <a class="social-icon" href="https://twitter.com/achrafrah"><i class="fab fa-twitter"></i></a>
-                        <a class="social-icon" href="https://www.facebook.com/profile.php?id=100008403002332"><i class="fab fa-facebook-f"></i></a>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Experience-->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Expérience professionnelle</h2>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Juillet 2022 - Aujourd'hui</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Ingénieur développeur .NET</h3>
-                            <h4>MARPOSS - STIL</h4>
-                            <div> 
-                                <p>Etant dans une équipe de 5 personnes j'ai travaillé sur plusieurs projet à savoir :
-                                    <h5><b>Wrappeur .NET et SWIG (2 mois) </b></h5>
-                                    <p>Le But du projet est de gérer une interopérabilité entre le C++ et C#.NET. Ce qui permet de :</p>
-                                    <ul>
-                                        <li>Lire les fonctions dans C++ en C#.NET. </li>
-                                        <li>Implémenter les bibliothèques de C++ à C#.NET. </li>
-                                        <li>Automatiser la création des modules et classes nécessaires en C#.NET pour lire les fonctions et les classes C++. </li>
-                                    </ul>
-                                    <h5><b>Machine reflet (3 mois) </b></h5>
-                                    <p>Développement d'un logiciel pour commander les moteurs dans 3 axes (x, y, z):</p>
-                                    <ul>
-                                        <li>Intégrer un nouveau moteur avec des limites softs. </li>
-                                        <li>Mise à jour en C#.NET pour :  </li>
-                                        <ul>
-                                            <li>Envoyer/Lecture des commandes. </li>
-                                            <li>Déterminer les types des moteurs utilisés. </li>
-                                            <li>Développer les procédures de homing et les joystick. </li>
-                                        </ul>
-                                        <li>Développer des scripts de code .dmc : </li>
-                                        <ul>
-                                            <li>Script joystick pour piloter les moteurs avec une manette.</li>
-                                            <li>Script Homing pour trouver : </li>
-                                            <ul>
-                                                <li>Le capteur installé dans le moteur </li>
-                                                <li>Déterminer les limites de fin de course (rotationnel "angulaire", axial "distance") autoriser. </li>
-                                                <li>Configurer les capteurs. </li>
-                                            </ul>
-                                        </ul>
-                                    </ul>
-                                    <h5><b>Sensor config Viewer C#.NET (2 mois)</b></h5>
-                                    <p>Logiciel qui permet de lire les logs :</p>
-                                    <ul>
-                                        <li>Pour analyser les fonctionnalités du capteur</li>
-                                        <li>Lecture des bdd du capteur</li>
-                                        <li>Repérer les différentes erreurs</li>
-                                        <li>Etudier la calibration des capteurs</li>
-                                        <li>Vérifier la conformité des capteurs</li>
-                                        <li>Créer les fichiers d'installation </li>
-                                    </ul>
-                                    </ul>
-                                    <h5><b>Chromapoint (3 mois) </b></h5>
-                                    <p>Développement des exemples en C#.NET pour lire et configurer les capteurs à savoir :</p>
-                                    <ul>
-                                        <li>La distance. </li>
-                                        <li>L'épaisseur. </li>
-                                        <li>L'altitude. </li>
-                                        <li>La profondeur. </li>
-                                        <li>Les encodeurs. </li>
-                                        <li>Les computedData. </li>
-                                    </ul>
-                                    <h5>WebConfigurator (4 mois) </h5>
-                                    <p>Développement d'un site web pour :</p>
-                                    <ul>
-                                        <li>Contrôler les capteurs. </li>
-                                        <li>Afficher les données. </li>
-                                        <li>Afficher les options des capteurs. </li>
-                                        <li>Configurer les capteurs. </li>
-                                        <li>Envoyer les commandes au capteurs. </li>
-                                        <li>Héberger le site web dans les capteurs. </li>
-                                        <li>Contrôler la bdd des capteurs. </li>
-                                        <li>Lecture et écriture des commandes et de la bdd. </li>
-                                    </ul>
-                           
-                               </p> 
-                           </div>
-                        </div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Août 2021 - Aujourd'hui</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Ingénieur en étude et développement </h3>
-                            <h4>HOPPS GROUP via My kiwi (3 mois)</h4>
-                            <div> 
-                                <p>Avec une équipe de 3 personnes j'ai effectué des développements en C# pour :
-                                    <ul>
-                                        <li>Développement des web services : Suivis/retours des colis. </li>
-                                        <li>Récupération et gestion des avis des utilisateurs avec le web service TrustPilot. </li>
-                                        <li>Colis Privé, Colis Privé Store : Mise en place des messages de suivi des colis. </li>
-                               </p> </ul>
-                           </div>
-                            <h4>ArcelorMittal via My kiwi (6 mois)</h4>
-                            <div> 
-                                <p>J'ai rejoins une équipe dynamique avec laquelle je vise à faire des développements en C# pour :
-                                    <ul>
-                                        <li>Travailler dans le métier de la logistique interne pour la gestion des stockages des bobines métalliques.</li>
-                                        <li>Développer les nouvelles fonctionnalités pour déployer Genesis sur la halle G. </li>
-                                        <li>Rédiger les spécifications fonctionnelles et techniques. </li>
-                                        <li>TMA (Tierce Maintenance Applicative) avec de nombreuses modifications à prendre en charge. </li>
-                                        <li>Dépannage de jour / analyse – support à l’équipe process Laminage / maintenance corrective / maintenance évolutive / projets. </li>
-                                        <li>Corriger les bugs Genesis sur les halles existantes J, K, EB1 et EB6. </li>
-                                        <li>Garantir la non-régression du système Genesis au fil des corrections et évolutions. </li>
-                               </p> </ul>
-                           </div>
-                        </div>
-                    </div>
-
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Octobre 2017 - Janvier 2021</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Développeur  IoT et logiciel </h3>
-                            <h4>ISITEC International</h4>
-                            <p>Au cours de mon travail, ma contribution s'est portée sur plusieurs projets à savoir :
-                                <ul>
-                                    <li>Développement d'un logiciel pour la gestion des meubles et des chariots connectés et la préparation des commandes dans des entrepôts en Vb.NET.</li>
-                                    <li>Développement d'une application logicielle pour commander des chariots connectés Vb.NET. </li>
-                                    <li>Développement d'un plugin SPOTLED à base des DLL UDmx pour piloter un pointeur lazer lors de la saisie ou le dépôt des colis en C++ et C#.NET.</li>
-                                    <li>Développement d'un plugin pour configurer les LIDAR pour détecter les cases ciblées par le meuble connecté C++ et Vb.NET.</li>
-                                    <li>Développement des plugins en Web Services (API REST, Soap et Json) pour avoir le statut des colis en mettant en place des informations de coordonnées, de suivis, d'affranchissement etc.</li>
-                                    <li>Développement d'une application Android et d'un logiciel en .NET pour la gestion des stocks avec des PDA.</li>
-                                    <li>Installation et mise à jour des logiciels sur les différentes tablettes Windows. </li>
-                                    <li>Configuration et mise en place des capteurs de distance pour détecter la quantité des colis C++. </li>
-                                    <li>Développement d'un logiciel de test de performances benchmark en .NET.</li>
-                                    <li>Développement d'un logiciel pour effectuer l'OCR depuis une caméra et un lecteur code barre Vb.NET et C++. </li>
-                                    <li>Développement et mise en place des systèmes embarqués Arduino, Raspberry Pi, ESP8266, M5Stack etc.</li>
-                                </ul>
-                            </p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Mars 2017 - Aout 2017</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Développeur IoT junior</h3>
-                            <h4>ISITEC international</h4>
-                            <p>Mise en place d'un prototype pour gérer l’usage et l’exploitation de bâtiments connectés.
-                                Le but est de voir les fonctionnalités et les paramètres à prendre en compte pour simuler les bâtiments connectés en temps réel. </p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Octobre 2017 - Mai 2017</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Job étudiant</h3>
-                            <h4 >Domino's Pizza</h4>
-                            <p>Je travaille en temps que préparateur et livreur de pizza.
-                            </p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Mars 2016 - Juillet 2016</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Stage en recherches et développement</h3>
-                            <h4>Groupe de Recherches en Électrotechnique et Automatique du Havre (GREAH)</h4>
-                            <p>Mon travail au sein du laboratoire GREAH consiste à étudier les différentes caractéristiques de la machine synchrone à aimant permanent double étoiles pour déterminer les angles de calage idéal, entre les deux étoiles, dans lesquels les courants de court circuit sont négligeables. (Matlab, Simulink, PSIM, C)</p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Février 2015 - Juin 2015</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Projet de fin d'études</h3>
-                            <h4>Groupe de Recherches en Électrotechnique et Automatique du Havre (GREAH)</h4>
-                            <p>Le travail d’étude et de recherche consiste à établir la communication des circuits électroniques conçus avec la carte Dspace. (Matlab, Simulink, PSIM, C) </p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Septembre 2015 - Aout 2015</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Job étudiant</h3>
-                            <h4>Microminute Le Havre</h4>
-                            <p>Dans mon travail je m'ocuppe de faire les tâches de réparation des ordinateurs, de formatages, de mises en route, d'installation des périphériques (Hardwares, Softwares ...)</p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Février 2014 - Juin 2014</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Stage de fin d'études</h3>
-                            <h4>Société Anonyme Marocaine de l'industrie du Raffinage (SAMIR)</h4>
-                            <p>Mon projet de fin d'étude s'est porté sur le problème de corrosion de l'échangeur de chaleur U36-E140</p>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-shrink-0"><span class="text-primary">Février 2013 - Mai 2013</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Stage d'étude et de découverte</h3>
-                            <h4 >Office National de l'Electricité et de l'Eau Potable (ONEP)</h4>
-                            <ul>
-                                <li>La supervision d'un parc éolien.</li>
-                                <li>La définition des différentes vitesses nominales du vent dans chaque site.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Education-->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Formation</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Janvier 2018 - Décembre 2021</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Laboratoire d'InfoRmatique en Image et Systèmes d'information (LIRIS) et la société ISITEC International (CIFRE)</h3>
-                            <h4>Doctorat</h4>
-                            <div>Méthodologie orientée service de développement des architectures IoT pour les domaines
-                                de la logistique des usines manufacturières et des bâtiments connectés : </div>
-                                <ul>
-                                    <li>Développement d'un logiciel de conception des architectures IoT sous Android et .NET.</li>
-                                    <li>Développement d'un web services avec la société Digi-Key API REST.</li>
-                                    <li>Mise en place d'un prototype de bâtiment connecté en Python et C++.</li>
-                                    <li>Conception d'un site web pour commander le prototype du bâtiment connecté. </li>
-                                    <li>Mise en place des systèmes embarqués en Python et C++.</li>
-                                    <li>Gestion des bases de données SqlLite sur Android, Sql, LINQ to SQL.</li>
-                                    <li>Implémentation des fichiers d'ontologies OWL, RDF et la lecture avec le plugin JenaOnto.</li>
-                                    <li>Bibliographie sur les objets connectés.</li>
-                                    <li>Rédaction du manuscrit de thèse.</li><br>
-                                    <h5>Publication des articles :</h5>
-                                <ul >
-                                    <li>
-                                        Rahmouni, A., da Silva, C. F., & Ghodous, P. (2020, December). 
-                                        <br/>Methodological approach for creating an IoT manufacturing application. 
-                                        <br/>In 2020 7th International Conference on Internet of Things: Systems, Management and Security (IOTSMS) (pp. 1-6). IEEE.
-                                        <br/>  <a href="https://ieeexplore.ieee.org/document/9340188">Lien de l'article</a>
-                                    </li>
-                                </ul>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Septembre 2016 - Juin 2017</span></div>
-                        <div class="flex-grow-1">
-                            <h3 >Université Claude Bernard Lyon 1</h3>
-                            <h4>Master informatique</h4>
-                            <h6>Compétence complémentaire en informatique : </h6>
-                            <ul>
-                                <li>Systèmes d’Information pour la Production.</li>
-                                <li>Systèmes d'information (Merise, UML).</li>
-                                <li>Base de données (Oracle/SQL).</li>
-                                <li>Visual Basic, C#, ASP.NET, Shell, C, C++, Java, Javascript, Python, PHP. </li>
-                                <li>Systèmes d'exploitation : Ubuntu, MacOS X, GNU/Linux Debian, Windows.</li>
-                                <li>Image(VRML).</li>
-                                <li>Interopérabilité(OWL, Web services).</li>
-                                <li>Cloud Computing(IaaS, SaaS, PaaS), Virtualisation, Containers (Docker), OpenStack.</li>
-                                <li>Modélisation des processus(BPMN).</li>
-                                <li>Modélisation Géométrique,CFAO, prototypage rapide (CATIA,Proengineer, ...).</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Septembre 2014 - Juin 2016</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Université du Havre</h3>
-                            <h4>Master en Sciences et Techniques</h4>
-                            <h6>Systèmes énergétiques électriques : </h6>
-                            <ul>
-                                <li>Gestion de projet et développement durable.</li>
-                                <li>Energies renouvelables et alternatives et méthodes avancées de conversion statique.</li>
-                                <li>Production et distribution de l’énergie électrique.</li>
-                                <li>Motorisation et commande d’axes. </li>
-                                <li>Outils mathématiques pour l’ingénieur : Conception par optimisation en génie électrique, Méthodes numériques.</li>
-                                <li>Commande des systèmes énergétiques électriques.</li>
-                                <li>Couplage et stockage.</li>
-                                <li>Machines électriques.</li>
-                                <li>Outils numériques appliqués aux ondes.</li>
-                                <li>Matériaux de l'électronique et du génie électrique.</li>
-                        </div>
-                       
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-shrink-0"><span class="text-primary">Septembre 2013 - Juin 2014</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Licence Sciences et Techniques</h3>
-                            <h4>Faculté des Sciences et techniques Mohammedia</h4>
-                            <div>Génie énergétique </div>
-                        </div>
-                        
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-shrink-0"><span class="text-primary">Septembre 2010 - Juin 2013</span></div>
-                        <div class="flex-grow-1">
-                            <h3>Faculté des Sciences et techniques Mohammedia</h3>
-                            <h4>Diplôme d’Études Universitaires Scientifiques et Techniques (DEUST)</h4>
-                            <p>Mathématiques, informatique et physique</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Compétences</h2>
-                    <h4 style="padding: 1rem;">Outils et langages de programmation </h4>
-                    <ul class="list-inline dev-icons">
-                        <li class="list-inline-item"><i class="fab fa-microsoft"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-cuttlefish"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-android"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-python"></i></li>
-                        <li class="list-inline-item"><i class="fas fa-database"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-java"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-php"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-js"></i></li>
-                    </ul>
-                    <h4 style="padding: 1rem;">Workflow</h4>
-                    <ul class="fa-ul">
-                        <li>
-                            Développeur en .NET (VB.NET & C#.NET)
-                        </li>
-                        <li>
-                      
-                            Mise en place des objets connectés (Python & C++)
-                        </li>
-                         <li>
-                           
-                            Développeur Web Services (Soap & Xml & Json & Http POST/GET)
-                        </li>
-                        <li>
-                           
-                            Développeur des interfaces Home-Machine
-                        </li>
-                        <li>
-                           
-                            Eligibilité à faire des montages et ajustements mécaniques
-                        </li>
-                       
-                        <li>
-                            Formation des clients
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Centres d'intérêt</h2>
-                    <ul class="interetItems">
-                        <li><strong>Musique</strong> : Solfège (2 ans), Violon (3 ans).</li>
-                        <li><strong>Sport</strong> : Tennis, Natation, Karaté, Football et KickBoxing</li>
-                        <li><strong>Gamer</strong> : ESport (League of legends) </li>
-                        <li><strong>Humanitaire</strong> : Au sein du Secours Catholique du Havre, aide à l’organisation des événements (aides alimentaires, voyages...) </li>
-                    </ul>
-                    <p> </p>
-                    <p></p>
-                    <p></p>
-                </div>
-            </section>
-            <hr class="m-0" />
-           <!-- Langues-->
-           <section class="resume-section" id="langues">
-            <div class="resume-section-content">
-                <h2 class="mb-5">Langues</h2>
-                <ul class="langItems">
-                    <li>Anglais</li>
-                    <li>Français</li>
-                    <li>Arabe</li>
-                </ul>
-            </div>
-        </section>
-        <hr class="m-0" />
+        <div class="nav-actions">
+          <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language to English">EN</button>
+          <button
+            type="button"
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Basculer le thème clair / sombre"
+            aria-pressed="false"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" style="display: none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="icon-btn nav-toggle"
+            id="navToggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Third party plugin JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero / About -->
+      <section class="hero" id="about">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.status">Ouvert aux opportunités Ingénieur Senior / R&amp;D en interne</span>
+              </div>
+
+              <h1 class="hero-title">
+                Achraf <span class="gradient-text">Rahmouni</span>
+              </h1>
+
+              <p class="hero-role" data-i18n="hero.role">
+                Ingénieur Logiciel Senior · C#/.NET, C++, Métrologie Optique &amp; IoT
+              </p>
+
+              <p class="hero-lead" data-i18n="hero.lead">
+                Avec plus de 8 ans d'expérience entre R&amp;D industrielle, développement C++ / .NET haute performance et systèmes connectés, je conçois des logiciels critiques — de la métrologie optique confocale (Global Industrie Award 2025) jusqu'aux déploiements industriels internationaux.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span data-i18n="hero.ctaContact">Me contacter</span>
+                </a>
+                <a href="#projects" class="btn btn-secondary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                  </svg>
+                  <span data-i18n="hero.ctaProjects">Voir mes réalisations</span>
+                </a>
+                <a
+                  href="assets/CV_Achraf_Rahmouni.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                  </svg>
+                  <span data-i18n="hero.ctaPrint">Télécharger mon CV (PDF)</span>
+                </a>
+              </div>
+
+              <div class="hero-socials">
+                <a
+                  class="social-pill"
+                  href="https://www.linkedin.com/in/achraf-rahmouni-878716b1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Profil LinkedIn d'Achraf Rahmouni"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M4.98 3.5a2.49 2.49 0 1 0 0 4.98 2.49 2.49 0 0 0 0-4.98ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.63c0-1.34-.02-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V21h-4V9Z"></path>
+                  </svg>
+                  LinkedIn
+                </a>
+                <a
+                  class="social-pill"
+                  href="https://github.com/AchrafRahmouni"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Profil GitHub d'Achraf Rahmouni"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path>
+                  </svg>
+                  GitHub
+                </a>
+                <a
+                  class="social-pill"
+                  href="https://ieeexplore.ieee.org/document/9340188"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Publication IEEE Xplore d'Achraf Rahmouni"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+                  </svg>
+                  IEEE Xplore
+                </a>
+                <a
+                  class="social-pill"
+                  href="mailto:achrafe.rahmouni@gmail.com"
+                  aria-label="Envoyer un email à Achraf Rahmouni"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  achrafe.rahmouni@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <aside class="profile-card" aria-label="Carte d'identité professionnelle">
+              <div class="avatar-wrap">
+                <img
+                  src="assets/img/avatar.jpg"
+                  alt="Portrait d'Achraf Rahmouni, Ingénieur Logiciel Senior"
+                  width="520"
+                  height="520"
+                />
+              </div>
+
+              <div class="profile-badges">
+                <span class="mini-badge gold">🏆 GI Award 2025</span>
+                <span class="mini-badge">C# / .NET</span>
+                <span class="mini-badge">C++</span>
+                <span class="mini-badge">IoT / Optique</span>
+              </div>
+
+              <div class="profile-meta">
+                <div class="profile-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span data-i18n="hero.location">Aix-en-Provence, France (Hybride / Mobilité)</span>
+                </div>
+                <div class="profile-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                  <span data-i18n="hero.current">STIL — Groupe Marposs (Métrologie Optique)</span>
+                </div>
+                <div class="profile-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                  <span data-i18n="hero.phd">R&amp;D CIFRE (LIRIS) · Auteur publié IEEE</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- KPI Strip -->
+          <div class="kpi-strip reveal">
+            <div class="kpi-card">
+              <div class="kpi-value">8+ ans</div>
+              <div class="kpi-label" data-i18n="kpi.expLabel">Développement logiciel industriel, C++/.NET &amp; IoT</div>
+            </div>
+            <div class="kpi-card is-award">
+              <div class="kpi-value" data-i18n="kpi.awardTitle">GI Award 2025</div>
+              <div class="kpi-label" data-i18n="kpi.awardLabel">Système PROFILO · Eurexpo Lyon (Marposs / STIL)</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value">IEEE IoTSMS</div>
+              <div class="kpi-label" data-i18n="kpi.ieeeLabel">Publication internationale · Recherche CIFRE (LIRIS)</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value">C++ · .NET · Lua</div>
+              <div class="kpi-label" data-i18n="kpi.stackLabel">Interopérabilité, Acquisition Temps Réel &amp; Embarqué</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Distinctions & Projects -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-eyebrow" data-i18n="projects.eyebrow">Distinctions &amp; Réalisations</div>
+            <h2 class="section-title" data-i18n="projects.title">Innovations primées &amp; Projets phares</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              Des réalisations concrètes en production : métrologie optique sub-micrométrique, passerelles C++/.NET, interfaces embarquées et systèmes IoT industriels.
+            </p>
+          </div>
+
+          <!-- Hero Feature: PROFILO Award -->
+          <article class="featured-award reveal">
+            <div>
+              <div class="award-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+                <span data-i18n="award.badge">Global Industrie Award 2025 — Eurexpo Lyon</span>
+              </div>
+
+              <h3 data-i18n="award.title">PROFILO — Profilomètre Optique Confocal Chromatique sans contact</h3>
+
+              <p data-i18n="award.desc">
+                Contribution à l'écosystème logiciel de <strong>PROFILO</strong> (Marposs / STIL), station compacte d'analyse de surface et de rugosité sub-micrométrique récompensée par un <strong>Global Industrie Award 2025</strong> au salon Global Industrie à Eurexpo Lyon.
+              </p>
+
+              <ul class="award-highlights">
+                <li data-i18n="award.b1">Développement sur <strong>PointSensorMap</strong> (2,5 ans) et scripts <strong>Lua</strong> d'acquisition et d'analyse de profils et surfaces.</li>
+                <li data-i18n="award.b2">Communication temps réel, diagnostic de calibration et SDK pour les contrôleurs optiques STIL (Zenith, CCS Prima, Optima+).</li>
+                <li data-i18n="award.b3">Mesure sans contact de rugosité (Profilo-R) et de contours (Profilo-C), sans usure ni déformation des matériaux.</li>
+              </ul>
+
+              <div class="tech-tags" style="margin-bottom: 20px">
+                <span class="tag">PointSensorMap</span>
+                <span class="tag">C# / .NET</span>
+                <span class="tag">C++</span>
+                <span class="tag">Lua</span>
+                <span class="tag">Optique Confocale</span>
+              </div>
+
+              <a
+                href="https://www.youtube.com/watch?v=ieRBgYGgFds"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold btn-sm"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span data-i18n="award.watch">Voir la démo sur YouTube</span>
+              </a>
+            </div>
+
+            <div>
+              <div
+                class="video-facade"
+                role="button"
+                tabindex="0"
+                data-video-id="ieRBgYGgFds"
+                data-title="Démonstration PROFILO — Marposs / STIL (Global Industrie Award 2025)"
+                aria-label="Lancer la vidéo de démonstration PROFILO"
+              >
+                <img
+                  src="https://img.youtube.com/vi/ieRBgYGgFds/hqdefault.jpg"
+                  alt="Aperçu vidéo du système PROFILO (Marposs / STIL)"
+                  loading="lazy"
+                />
+                <div class="video-overlay">
+                  <div class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                    </svg>
+                  </div>
+                  <span class="video-caption" data-i18n="award.playCaption">Cliquer pour lancer la démo PROFILO</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- IEEE Publication Feature -->
+          <article class="ieee-card reveal">
+            <div class="ieee-content">
+              <div class="ieee-badge" data-i18n="ieee.badge">Publication Scientifique IEEE — IoTSMS 2020</div>
+              <h3>Methodological approach for creating an IoT manufacturing application</h3>
+              <p class="ieee-meta">
+                A. Rahmouni, C. F. da Silva, P. Ghodous · <em>7th International Conference on Internet of Things: Systems, Management and Security (IoTSMS)</em>, pp. 1–6, IEEE, Déc. 2020.
+              </p>
+              <p class="ieee-desc" data-i18n="ieee.desc">
+                Travaux de recherche CIFRE menés avec le laboratoire LIRIS (Université Lyon 1) et ISITEC International : méthodologie orientée services pour concevoir des architectures IoT industrielles et bâtiments connectés (ontologies OWL/RDF, API REST Digi-Key, .NET, Android, Python, C++).
+              </p>
+            </div>
+            <div>
+              <a
+                href="https://ieeexplore.ieee.org/document/9340188"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" x2="21" y1="14" y2="3"></line>
+                </svg>
+                <span data-i18n="ieee.cta">Consulter sur IEEE Xplore</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Filterable Technical Projects Grid -->
+          <div class="projects-toolbar reveal">
+            <h3 data-i18n="projects.gridTitle">Projets techniques réalisés</h3>
+            <div class="filter-pills" role="group" aria-label="Filtrer les projets par domaine">
+              <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter.all">Tous</button>
+              <button type="button" class="filter-btn" data-filter="metrology" aria-pressed="false" data-i18n="filter.metrology">Métrologie (STIL)</button>
+              <button type="button" class="filter-btn" data-filter="interop" aria-pressed="false" data-i18n="filter.interop">C++ / .NET &amp; Industrie</button>
+              <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false" data-i18n="filter.iot">IoT &amp; Logistique</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card reveal" data-category="metrology interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18"></path>
+                    <path d="m19 9-5 5-4-4-3 3"></path>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 2,5 ans</span>
+              </div>
+              <h4>PointSensorMap &amp; Scripts Lua</h4>
+              <p data-i18n="p1.desc">
+                Suite logicielle de métrologie de surface et profilométrie pour capteurs optiques STIL : scripts Lua d'acquisition profils/surfaces, automatisation de mesures en production et intégration capteurs.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">Lua</span>
+                <span class="tag">C# / .NET</span>
+                <span class="tag">C++</span>
+                <span class="tag neutral">PROFILO</span>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal" data-category="metrology interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 2 mois</span>
+              </div>
+              <h4>Wrappeur .NET (Interopérabilité C++ ↔ C#)</h4>
+              <p data-i18n="p2.desc">
+                Passerelle d'interopérabilité automatisée entre bibliothèques natives C++ et C#.NET via SWIG, P/Invoke et Marshalling, générant automatiquement les modules et classes managées.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C++</span>
+                <span class="tag">C#.NET</span>
+                <span class="tag">SWIG</span>
+                <span class="tag neutral">P/Invoke</span>
+                <span class="tag neutral">Marshalling</span>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card reveal" data-category="metrology iot">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M2 12h20"></path>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 4 mois</span>
+              </div>
+              <h4>WebConfigurator Embarqué (Zenith 2V / 5K)</h4>
+              <p data-i18n="p3.desc">
+                Application web hébergée directement dans les capteurs optiques Zenith 2V et Zenith 5K : pilotage en temps réel, lecture/écriture BDD capteur, triggers, encodeurs, réseau et sorties numériques.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">PHP</span>
+                <span class="tag">Ajax / jQuery</span>
+                <span class="tag neutral">HTML / CSS</span>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card reveal" data-category="metrology interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="m9 15 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 10 mois</span>
+              </div>
+              <h4>SensorCfgViewerNet &amp; SDK DLL_CHR</h4>
+              <p data-i18n="p4.desc">
+                Logiciel d'analyse des logs et BDD capteurs (calibration, conformité, diagnostic d'erreurs, installeurs) pour contrôleurs 1 et 2 voies (CCS Prima, Zenith 1A–2BES, 5K) + SDK d'exemples DLL_CHR en C#.NET.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C#.NET</span>
+                <span class="tag">C++</span>
+                <span class="tag neutral">SDK / DLL</span>
+                <span class="tag neutral">Calibration</span>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card reveal" data-category="metrology interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 3 mois</span>
+              </div>
+              <h4>Reflet — Commande Moteurs 3 Axes</h4>
+              <p data-i18n="p5.desc">
+                Évolution logicielle WPF / C#.NET / C++ pour piloter 3 axes motorisés : intégration d'un nouveau moteur avec limites logicielles, pilotage joystick et scripts .dmc de homing (fins de course angulaires &amp; axiales).
+              </p>
+              <div class="tech-tags">
+                <span class="tag">WPF</span>
+                <span class="tag">C#.NET</span>
+                <span class="tag">C++</span>
+                <span class="tag neutral">Scripts .dmc</span>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article class="project-card reveal" data-category="metrology interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                  </svg>
+                </div>
+                <span class="project-context">STIL · 2 mois</span>
+              </div>
+              <h4>Benchmark Temps Réel Capteurs</h4>
+              <p data-i18n="p6.desc">
+                Logiciel de test de performances C++ / C#.NET mesurant les temps de réponse, la cadence d'acquisition et le débit de données des contrôleurs OPTIMA+, PRIMA et ZENITH 5K.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C++</span>
+                <span class="tag">C#.NET</span>
+                <span class="tag neutral">OPTIMA+ / PRIMA</span>
+                <span class="tag neutral">ZENITH 5K</span>
+              </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article class="project-card reveal" data-category="iot interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                  </svg>
+                </div>
+                <span class="project-context">ISITEC · Safran / Faurecia</span>
+              </div>
+              <h4>Systèmes Pick-to-Light, SPOTLED &amp; OCR</h4>
+              <p data-i18n="p7.desc">
+                Chariots et meubles connectés (Safran, Faurecia, La Poste) : détection LIDAR/SICK, guidage laser SPOTLED (DMX/RS232), OCR caméras (Honeywell, Zebra, Newland), ESP8266/M5Stack et Web Services UPS &amp; La Poste Suisse.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C# / VB.NET</span>
+                <span class="tag">C++</span>
+                <span class="tag">LIDAR / OCR</span>
+                <span class="tag neutral">ESP8266 / Android</span>
+              </div>
+            </article>
+
+            <!-- Project 8 -->
+            <article class="project-card reveal" data-category="interop">
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                  </svg>
+                </div>
+                <span class="project-context">ArcelorMittal · 6 mois</span>
+              </div>
+              <h4>Système Logistique Genesis (Sidérurgie)</h4>
+              <p data-i18n="p8.desc">
+                Développements C#/.NET pour la logistique interne de bobines métalliques : déploiement sur la Halle G, maintenance corrective/évolutive sur 5 halles (J, K, EB1, EB6), spécifications et garantie de non-régression.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C# / .NET</span>
+                <span class="tag">TMA</span>
+                <span class="tag neutral">Spécifications</span>
+                <span class="tag neutral">Non-régression</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Experience -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-eyebrow" data-i18n="exp.eyebrow">Parcours</div>
+            <h2 class="section-title" data-i18n="exp.title">Expériences professionnelles</h2>
+            <p class="section-subtitle" data-i18n="exp.subtitle">
+              Une progression continue alliant architecture logicielle C++ / .NET, instrumentation optique de précision et déploiements industriels en Europe.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <!-- STIL -->
+            <article class="timeline-item current reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp.stil.role">Ingénieur Développement Logiciel C++ / C#.NET &amp; Métrologie Optique</h3>
+                  <div class="timeline-company">STIL — Groupe Marposs (Science et Technique d'Industrie de la Lumière) · Aix-en-Provence</div>
+                </div>
+                <span class="timeline-date" data-i18n="exp.stil.date">2022 — Aujourd'hui</span>
+              </div>
+              <p class="timeline-summary" data-i18n="exp.stil.summary">
+                Conception et évolution des suites logicielles, interfaces embarquées et SDK haute cadence pour les capteurs optiques confocaux chromatiques sans contact.
+              </p>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.stil.b1"><strong>PROFILO (Global Industrie Award 2025)</strong> &amp; <strong>PointSensorMap (2,5 ans)</strong> : évolutions logicielles et scripts Lua d'acquisition et d'analyse de profils et surfaces.</li>
+                <li data-i18n="exp.stil.b2"><strong>Interopérabilité C++ / C#.NET</strong> : développement d'un Wrappeur .NET (SWIG, P/Invoke, Marshalling) et du SDK <strong>DLL_CHR</strong> (distance, épaisseur, altitude, encodeurs, computedData).</li>
+                <li data-i18n="exp.stil.b3"><strong>WebConfigurator (4 mois)</strong> : site web embarqué dans les contrôleurs Zenith 2V &amp; Zenith 5K (PHP, JS, Ajax, BDD capteur, triggers, encodeurs, réseau).</li>
+                <li data-i18n="exp.stil.b4"><strong>SensorCfgViewerNet (5 mois)</strong> &amp; <strong>Benchmark (2 mois)</strong> : analyse de logs/calibration/conformité et mesure des temps de réponse et débits (OPTIMA+, PRIMA, ZENITH 5K).</li>
+                <li data-i18n="exp.stil.b5"><strong>Reflet (3 mois)</strong> : pilotage 3 axes en WPF/C#/C++ avec limites logicielles, joystick et scripts .dmc de homing.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tag">C# / .NET</span>
+                <span class="tag">C++</span>
+                <span class="tag">WPF</span>
+                <span class="tag">Lua</span>
+                <span class="tag">SWIG / P/Invoke</span>
+                <span class="tag neutral">JS / PHP / Ajax</span>
+                <span class="tag neutral">Scripts .dmc</span>
+              </div>
+            </article>
+
+            <!-- My Kiwi -->
+            <article class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp.kiwi.role">Ingénieur Études et Développement C# (.NET)</h3>
+                  <div class="timeline-company">My Kiwi (ESN) · Missions ArcelorMittal &amp; HOPPS GROUP</div>
+                </div>
+                <span class="timeline-date" data-i18n="exp.kiwi.date">Août 2021 — 2022</span>
+              </div>
+              <p class="timeline-summary" data-i18n="exp.kiwi.summary">
+                Interventions en développement C#/.NET sur des plateformes logistiques et e-commerce à forts enjeux opérationnels.
+              </p>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.kiwi.b1"><strong>ArcelorMittal (6 mois)</strong> : développements C#/.NET sur le système <em>Genesis</em> (gestion de stockage de bobines métalliques), déploiement Halle G, spécifications fonctionnelles &amp; techniques, TMA et non-régression sur les halles J, K, EB1 et EB6.</li>
+                <li data-i18n="exp.kiwi.b2"><strong>HOPPS GROUP / Colis Privé (3 mois)</strong> : développements C# en équipe de 3 sur les Web Services de suivi/retour colis, intégration de l'API TrustPilot et notifications Colis Privé &amp; Colis Privé Store.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tag">C# / .NET</span>
+                <span class="tag">Web Services</span>
+                <span class="tag">API TrustPilot</span>
+                <span class="tag neutral">TMA</span>
+                <span class="tag neutral">SQL</span>
+              </div>
+            </article>
+
+            <!-- ISITEC & LIRIS -->
+            <article class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp.isitec.role">Ingénieur Développeur IoT &amp; Logiciel · Chercheur CIFRE</h3>
+                  <div class="timeline-company">ISITEC International &amp; Laboratoire LIRIS (Université Lyon 1) · Lyon</div>
+                </div>
+                <span class="timeline-date" data-i18n="exp.isitec.date">Mars 2017 — Janvier 2021</span>
+              </div>
+              <p class="timeline-summary" data-i18n="exp.isitec.summary">
+                Développement complet de solutions logicielles industrielles, prototypes IoT embarqués et automatismes logistiques, couplé à une thèse CIFRE publiée à l'IEEE.
+              </p>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.isitec.b1">Applications <strong>.NET (C# / VB.NET)</strong>, <strong>C++</strong> et <strong>Android / PDA</strong> pour chariots connectés, meubles Pick-to-Light, capteurs LIDAR/SICK, pointeurs laser SPOTLED (DMX/RS232) et OCR caméras/douchettes (Honeywell, Zebra, Newland).</li>
+                <li data-i18n="exp.isitec.b2">Développement de <strong>Web Services (REST, SOAP, JSON)</strong> pour suivi colis, affranchissement et téléchargement de signatures (UPS, La Poste Suisse, TBC Post).</li>
+                <li data-i18n="exp.isitec.b3">Systèmes embarqués (Arduino, Raspberry Pi 3B+, ESP8266, M5Stack, bus CAN), mise en service électromécanique et formation clients sur sites en Europe.</li>
+                <li data-i18n="exp.isitec.b4">Recherche CIFRE avec le <strong>LIRIS</strong> : ontologies OWL/RDF (JenaOnto), API REST Digi-Key, méthodologie IoT orientée services et <strong>publication IEEE IoTSMS 2020</strong>.</li>
+              </ul>
+              <div class="timeline-clients" data-i18n="exp.isitec.clients">
+                Clients &amp; déploiements majeurs : Safran, Faurecia (Montbéliard, Étupes), Toyota, La Poste (FR &amp; Suisse), UPS, RTE, TBC Post (Belgique), Amsterdam, Suède &amp; Canada.
+              </div>
+              <div class="tech-tags">
+                <span class="tag">C# / VB.NET</span>
+                <span class="tag">C++</span>
+                <span class="tag">Python</span>
+                <span class="tag">Android / SQLite</span>
+                <span class="tag neutral">REST / SOAP</span>
+                <span class="tag neutral">ESP8266 / M5Stack / RPi</span>
+                <span class="tag neutral">OWL / RDF</span>
+              </div>
+            </article>
+
+            <!-- GREAH -->
+            <article class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp.greah.role">Projets &amp; Stage R&amp;D — Génie Électrique &amp; Systèmes Temps Réel</h3>
+                  <div class="timeline-company">Laboratoire GREAH — Université du Havre</div>
+                </div>
+                <span class="timeline-date" data-i18n="exp.greah.date">2015 — 2016</span>
+              </div>
+              <p class="timeline-summary" data-i18n="exp.greah.summary">
+                Étude et optimisation d'une machine synchrone à aimants permanents double étoile (détermination des angles de calage minimisant les courants de court-circuit) et communication de circuits électroniques sur carte temps réel dSPACE.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">C</span>
+                <span class="tag">Matlab / Simulink</span>
+                <span class="tag neutral">dSPACE</span>
+                <span class="tag neutral">PSIM</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-eyebrow" data-i18n="skills.eyebrow">Stack Technique</div>
+            <h2 class="section-title" data-i18n="skills.title">Compétences &amp; Expertises</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">
+              Un profil hybride à l'aise de la couche bas niveau (capteurs, drivers, C++) jusqu'aux applications métiers robustes (.NET, WPF, Web Services).
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <div class="skill-group-header">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3 data-i18n="skills.g1">Logiciel &amp; Interopérabilité</h3>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip primary">C# / .NET</span>
+                <span class="skill-chip primary">C++</span>
+                <span class="skill-chip primary">WPF / IHM</span>
+                <span class="skill-chip">VB.NET</span>
+                <span class="skill-chip">SWIG / P/Invoke / Marshalling</span>
+                <span class="skill-chip">Lua</span>
+                <span class="skill-chip">SQL / SQLite / LINQ</span>
+                <span class="skill-chip">Java</span>
+              </div>
+            </div>
+
+            <div class="skill-group reveal">
+              <div class="skill-group-header">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                  </svg>
+                </div>
+                <h3 data-i18n="skills.g2">IoT, Embarqué &amp; Instrumentation</h3>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip primary">Capteurs Optiques Confocaux</span>
+                <span class="skill-chip primary">Python</span>
+                <span class="skill-chip">Scripts .dmc / Motion 3 axes</span>
+                <span class="skill-chip">Raspberry Pi / Arduino</span>
+                <span class="skill-chip">ESP8266 / M5Stack</span>
+                <span class="skill-chip">LIDAR / SICK / OCR</span>
+                <span class="skill-chip">DMX / RS232 / Bus CAN</span>
+                <span class="skill-chip">Android / PDA</span>
+              </div>
+            </div>
+
+            <div class="skill-group reveal">
+              <div class="skill-group-header">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M2 12h20"></path>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </div>
+                <h3 data-i18n="skills.g3">Web, API &amp; Architecture</h3>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip primary">API REST / SOAP / JSON / XML</span>
+                <span class="skill-chip">Web Embarqué (PHP / JS / Ajax)</span>
+                <span class="skill-chip">HTML5 / CSS3</span>
+                <span class="skill-chip">Ontologies OWL / RDF</span>
+                <span class="skill-chip">Docker / Linux / Windows</span>
+                <span class="skill-chip">UML / Merise</span>
+              </div>
+            </div>
+
+            <div class="skill-group reveal">
+              <div class="skill-group-header">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <h3 data-i18n="skills.g4">Industrie &amp; Savoir-Faire</h3>
+              </div>
+              <div class="skill-chips">
+                <span class="skill-chip primary">Métrologie &amp; Calibration</span>
+                <span class="skill-chip">Benchmark &amp; Temps Réel</span>
+                <span class="skill-chip">Spécifications &amp; TMA</span>
+                <span class="skill-chip">Tests &amp; Non-régression</span>
+                <span class="skill-chip">Déploiement International</span>
+                <span class="skill-chip">Formation Clients</span>
+                <span class="skill-chip">Intégration Mécatronique</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education, Languages & Interests -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-eyebrow" data-i18n="edu.eyebrow">Formation &amp; Profil</div>
+            <h2 class="section-title" data-i18n="edu.title">Formation, Langues &amp; Centres d'intérêt</h2>
+          </div>
+
+          <div class="bento-grid">
+            <div class="edu-list">
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <h3 data-i18n="edu.e1.title">Travaux de Recherche Doctorat CIFRE — Architectures IoT</h3>
+                  <span class="timeline-date">2018 — 2021</span>
+                </div>
+                <div class="edu-school">Laboratoire LIRIS (Université Claude Bernard Lyon 1) &amp; ISITEC International</div>
+                <p data-i18n="edu.e1.desc">
+                  Méthodologie orientée services pour la logistique manufacturière et les bâtiments connectés (ontologies OWL/RDF, .NET, Android, Python, C++). Publication à la conférence IEEE IoTSMS 2020.
+                </p>
+              </article>
+
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <h3 data-i18n="edu.e2.title">Master Informatique — Compétence Complémentaire en Informatique (CCI)</h3>
+                  <span class="timeline-date">2016 — 2017</span>
+                </div>
+                <div class="edu-school">Université Claude Bernard Lyon 1</div>
+                <p data-i18n="edu.e2.desc">
+                  Systèmes d'information pour la production, bases de données (Oracle/SQL), C#, C++, Java, Python, Web, Docker, Cloud, Interopérabilité (OWL / Web Services), UML &amp; BPMN.
+                </p>
+              </article>
+
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <h3 data-i18n="edu.e3.title">Master Sciences &amp; Techniques — Systèmes Énergétiques Électriques</h3>
+                  <span class="timeline-date">2014 — 2016</span>
+                </div>
+                <div class="edu-school">Université du Havre</div>
+                <p data-i18n="edu.e3.desc">
+                  Commande des systèmes, motorisation et commande d'axes, conversion statique, optimisation, méthodes numériques et gestion de projet industriel.
+                </p>
+              </article>
+
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <h3 data-i18n="edu.e4.title">Licence Génie Énergétique &amp; DEUST Maths / Informatique / Physique</h3>
+                  <span class="timeline-date">2010 — 2014</span>
+                </div>
+                <div class="edu-school">Faculté des Sciences et Techniques (FST) Mohammedia</div>
+                <p data-i18n="edu.e4.desc">
+                  Socle scientifique solide en mathématiques appliquées, physique, informatique et génie énergétique.
+                </p>
+              </article>
+            </div>
+
+            <div class="side-stack">
+              <div class="info-panel reveal">
+                <h3 data-i18n="lang.title">Langues</h3>
+                <ul class="lang-list">
+                  <li class="lang-row">
+                    <div class="lang-head">
+                      <strong data-i18n="lang.fr">Français</strong>
+                      <span data-i18n="lang.frLevel">Courant / Bilingue</span>
+                    </div>
+                    <div class="lang-bar"><div class="lang-bar-fill" style="width: 100%"></div></div>
+                  </li>
+                  <li class="lang-row">
+                    <div class="lang-head">
+                      <strong data-i18n="lang.en">Anglais</strong>
+                      <span data-i18n="lang.enLevel">Professionnel &amp; Scientifique (IEEE)</span>
+                    </div>
+                    <div class="lang-bar"><div class="lang-bar-fill" style="width: 85%"></div></div>
+                  </li>
+                  <li class="lang-row">
+                    <div class="lang-head">
+                      <strong data-i18n="lang.ar">Arabe</strong>
+                      <span data-i18n="lang.arLevel">Langue maternelle</span>
+                    </div>
+                    <div class="lang-bar"><div class="lang-bar-fill" style="width: 100%"></div></div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="info-panel reveal">
+                <h3 data-i18n="int.title">Centres d'intérêt</h3>
+                <ul class="interest-list">
+                  <li>
+                    <strong data-i18n="int.music">Musique :</strong>
+                    <span data-i18n="int.musicDesc">Violon (3 ans) &amp; Solfège (2 ans).</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="int.sport">Sports :</strong>
+                    <span data-i18n="int.sportDesc">Tennis, Natation, Karaté, Kickboxing &amp; Football.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="int.esport">Esport :</strong>
+                    <span data-i18n="int.esportDesc">Stratégie compétitive &amp; esprit d'équipe.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="int.vol">Engagement :</strong>
+                    <span data-i18n="int.volDesc">Bénévolat au Secours Catholique du Havre (organisation d'événements et aides alimentaires).</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-box reveal">
+            <h2 data-i18n="contact.title">Vous recrutez un Ingénieur Senior C#/.NET, C++ ou IoT Industriel ?</h2>
+            <p data-i18n="contact.desc">
+              Échangeons sur un poste d'ingénieur en interne, un rôle technique à responsabilités ou un projet R&amp;D industriel exigeant.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:achrafe.rahmouni@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-i18n="contact.emailBtn">Envoyer un e-mail</span>
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="copyEmailBtn"
+                data-email="achrafe.rahmouni@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span data-i18n="contact.copyBtn">Copier l'e-mail</span>
+              </button>
+              <a
+                href="assets/CV_Achraf_Rahmouni.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" x2="12" y1="15" y2="3"></line>
+                </svg>
+                <span data-i18n="contact.cvBtn">CV (PDF)</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/achraf-rahmouni-878716b1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/AchrafRahmouni"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          &copy; <span id="currentYear">2026</span> Achraf Rahmouni —
+          <span data-i18n="footer.rights">Tous droits réservés.</span>
+        </div>
+        <div>
+          Aix-en-Provence, France · C#/.NET · C++ · IoT &amp; Métrologie Optique ·
+          <a href="v1/index.html" data-i18n="footer.v1">Ancien portfolio (v1)</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/scripts.js"></script>
+  </body>
 </html>

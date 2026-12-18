@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>CV — Achraf Rahmouni — Ingénieur Logiciel Senior (.NET / C++ · Métrologie Optique &amp; IoT)</title>
+    <style>
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        width: 210mm;
+        height: 297mm;
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        color: #1e293b;
+        background: #ffffff;
+        font-size: 8.6pt;
+        line-height: 1.38;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        overflow: hidden;
+      }
+
+      .page {
+        width: 210mm;
+        height: 297mm;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Top Header Band */
+      .header {
+        background: linear-gradient(135deg, #0b132b 0%, #162447 100%);
+        color: #ffffff;
+        padding: 15px 22px 14px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .header::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 3px;
+        background: linear-gradient(90deg, #38bdf8, #818cf8, #f59e0b, #34d399);
+      }
+
+      .header-left {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .avatar {
+        width: 68px;
+        height: 68px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2.5px solid #38bdf8;
+        flex-shrink: 0;
+      }
+
+      .name {
+        font-size: 19pt;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1.08;
+        color: #ffffff;
+      }
+
+      .name span {
+        color: #38bdf8;
+      }
+
+      .headline {
+        font-size: 9.8pt;
+        font-weight: 600;
+        color: #e2e8f0;
+        margin-top: 3px;
+      }
+
+      .award-pill {
+        display: inline-block;
+        margin-top: 5px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: rgba(251, 191, 36, 0.16);
+        border: 1px solid rgba(251, 191, 36, 0.55);
+        color: #fcd34d;
+        font-size: 7.4pt;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
+      .header-right {
+        text-align: right;
+        font-size: 8pt;
+        line-height: 1.5;
+        color: #cbd5e1;
+        flex-shrink: 0;
+      }
+
+      .header-right a {
+        color: #7dd3fc;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      /* Summary Bar */
+      .summary-bar {
+        background: #f8fafc;
+        border-bottom: 1px solid #e2e8f0;
+        padding: 9px 22px;
+        font-size: 8.3pt;
+        color: #334155;
+        line-height: 1.42;
+      }
+
+      .summary-bar strong {
+        color: #0f172a;
+      }
+
+      /* Body Columns */
+      .content {
+        display: grid;
+        grid-template-columns: 1.92fr 1fr;
+        flex: 1;
+        overflow: hidden;
+      }
+
+      .main-col {
+        padding: 13px 18px 12px 22px;
+        border-right: 1px solid #e2e8f0;
+      }
+
+      .side-col {
+        padding: 13px 18px 12px 15px;
+        background: #fafcff;
+      }
+
+      .sec-title {
+        font-size: 9.2pt;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #0369a1;
+        border-bottom: 1.5px solid #bae6fd;
+        padding-bottom: 3px;
+        margin-bottom: 8px;
+      }
+
+      .side-sec {
+        margin-bottom: 12px;
+      }
+
+      .side-sec:last-child {
+        margin-bottom: 0;
+      }
+
+      /* Experience Items */
+      .exp {
+        margin-bottom: 10px;
+      }
+
+      .exp:last-child {
+        margin-bottom: 0;
+      }
+
+      .exp-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .exp-role {
+        font-size: 9.2pt;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .exp-date {
+        font-size: 7.6pt;
+        font-weight: 700;
+        color: #0369a1;
+        background: #e0f2fe;
+        padding: 1px 7px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+
+      .exp-company {
+        font-size: 8.2pt;
+        font-weight: 600;
+        color: #475569;
+        margin: 1px 0 4px;
+      }
+
+      .exp-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .exp-list li {
+        position: relative;
+        padding-left: 10px;
+        margin-bottom: 2.5px;
+        font-size: 8pt;
+        color: #334155;
+        line-height: 1.35;
+      }
+
+      .exp-list li::before {
+        content: '▸';
+        position: absolute;
+        left: 0;
+        color: #0284c7;
+        font-weight: 700;
+      }
+
+      .exp-list li strong {
+        color: #0f172a;
+      }
+
+      .exp-clients {
+        margin-top: 3px;
+        padding: 3px 7px;
+        background: #f1f5f9;
+        border-left: 2.5px solid #0284c7;
+        font-size: 7.5pt;
+        color: #334155;
+      }
+
+      /* Distinctions */
+      .dist-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-left: 3px solid #d97706;
+        border-radius: 5px;
+        padding: 6px 8px;
+        margin-bottom: 6px;
+        font-size: 7.6pt;
+        line-height: 1.33;
+      }
+
+      .dist-card.ieee {
+        border-left-color: #0284c7;
+        margin-bottom: 0;
+      }
+
+      .dist-card strong {
+        display: block;
+        color: #0f172a;
+        font-size: 7.9pt;
+        margin-bottom: 1px;
+      }
+
+      /* Skills */
+      .skill-cat {
+        margin-bottom: 6px;
+      }
+
+      .skill-cat:last-child {
+        margin-bottom: 0;
+      }
+
+      .skill-cat-title {
+        font-size: 7.7pt;
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 2px;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3px;
+      }
+
+      .chip {
+        display: inline-block;
+        padding: 1.5px 5.5px;
+        border-radius: 4px;
+        font-size: 7.2pt;
+        font-weight: 600;
+        background: #e2e8f0;
+        color: #1e293b;
+      }
+
+      .chip.accent {
+        background: #e0f2fe;
+        color: #0369a1;
+      }
+
+      /* Education */
+      .edu-item {
+        margin-bottom: 6px;
+      }
+
+      .edu-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .edu-year {
+        font-size: 7.3pt;
+        font-weight: 700;
+        color: #0369a1;
+      }
+
+      .edu-deg {
+        font-size: 7.9pt;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.25;
+      }
+
+      .edu-school {
+        font-size: 7.4pt;
+        color: #475569;
+      }
+
+      /* Languages */
+      .lang-grid {
+        display: grid;
+        gap: 3px;
+        font-size: 7.8pt;
+      }
+
+      .lang-row {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .lang-row span {
+        color: #475569;
+        font-weight: 600;
+      }
+
+      /* Interests */
+      .interests {
+        font-size: 7.5pt;
+        color: #334155;
+        line-height: 1.38;
+      }
+
+      .interests strong {
+        color: #0f172a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <img class="avatar" src="img/avatar.jpg" alt="Achraf Rahmouni" />
+          <div>
+            <div class="name">ACHRAF <span>RAHMOUNI</span></div>
+            <div class="headline">Ingénieur Logiciel Senior · C# / .NET · C++ · Métrologie Optique &amp; IoT</div>
+            <div class="award-pill">★ Lauréat Global Industrie Award 2025 (PROFILO · Eurexpo Lyon) &amp; Auteur IEEE</div>
+          </div>
+        </div>
+        <div class="header-right">
+          <div>Aix-en-Provence (13090), France</div>
+          <div>06 58 45 47 98</div>
+          <div><a href="mailto:achrafe.rahmouni@gmail.com">achrafe.rahmouni@gmail.com</a></div>
+          <div><a href="https://achrafrahmouni.github.io/portfolio/">achrafrahmouni.github.io/portfolio</a></div>
+          <div>linkedin.com/in/achraf-rahmouni-878716b1</div>
+        </div>
+      </header>
+
+      <!-- Profile Summary -->
+      <div class="summary-bar">
+        <strong>Profil :</strong> Ingénieur logiciel confirmé (<strong>8+ ans d'expérience</strong>) spécialisé en développement <strong>C#/.NET, C++</strong>, interopérabilité bas niveau et systèmes industriels/IoT. De la R&amp;D (CIFRE LIRIS, publication IEEE) jusqu'à la métrologie optique sub-micrométrique (STIL — Groupe Marposs) et aux déploiements internationaux, je conçois des solutions logicielles fiables, maintenables et orientées performance.
+      </div>
+
+      <!-- 2-Column Content -->
+      <div class="content">
+        <!-- Main Column -->
+        <main class="main-col">
+          <div class="sec-title">Expériences Professionnelles</div>
+
+          <!-- STIL -->
+          <section class="exp">
+            <div class="exp-head">
+              <div class="exp-role">Ingénieur Développement Logiciel C++ / C#.NET &amp; Métrologie Optique</div>
+              <div class="exp-date">2022 – Aujourd'hui</div>
+            </div>
+            <div class="exp-company">STIL — Groupe Marposs (Science et Technique d'Industrie de la Lumière) · Aix-en-Provence</div>
+            <ul class="exp-list">
+              <li><strong>PROFILO (Global Industrie Award 2025 — Eurexpo Lyon)</strong> &amp; <strong>PointSensorMap (2,5 ans)</strong> : développements sur la suite de métrologie de surface et scripts <strong>Lua</strong> d'acquisition/analyse de profils et surfaces optiques sans contact.</li>
+              <li><strong>Wrappeur .NET (2 mois)</strong> : interopérabilité automatisée <strong>C++ ↔ C#.NET</strong> via <strong>SWIG, P/Invoke et Marshalling</strong> pour exposer les bibliothèques natives C++ et générer les modules/classes managés.</li>
+              <li><strong>SensorCfgViewerNet (5 mois) &amp; SDK DLL_CHR (5 mois)</strong> : outil d'analyse logs/BDD capteurs (calibration, conformité, diagnostic d'erreurs, installeurs) sur contrôleurs 1 et 2 voies (CCS Prima, Zenith 1A–2BES, 5K) + exemples C#.NET (distance, épaisseur, altitude, encodeurs, computedData).</li>
+              <li><strong>WebConfigurator (4 mois)</strong> : site web embarqué directement dans les contrôleurs <em>Zenith 2V &amp; Zenith 5K</em> (HTML/CSS/PHP/JS/jQuery/Ajax — pilotage, BDD capteur, triggers, encodeurs, réseau, sorties numériques).</li>
+              <li><strong>Reflet (3 mois) &amp; Benchmark (2 mois)</strong> : logiciel <strong>WPF/C#/C++</strong> de commande moteurs 3 axes (limites softs, joystick, scripts <strong>.dmc</strong> de homing angulaire/axial) et banc de performances temps réel (OPTIMA+, PRIMA, ZENITH 5K).</li>
+            </ul>
+          </section>
+
+          <!-- My Kiwi -->
+          <section class="exp">
+            <div class="exp-head">
+              <div class="exp-role">Ingénieur Études et Développement C# (.NET)</div>
+              <div class="exp-date">Août 2021 – 2022</div>
+            </div>
+            <div class="exp-company">My Kiwi (ESN) · Missions ArcelorMittal &amp; HOPPS GROUP</div>
+            <ul class="exp-list">
+              <li><strong>ArcelorMittal (6 mois)</strong> : développements C#/.NET sur le système logistique interne <em>Genesis</em> (stockage de bobines métalliques), déploiement Halle G, spécifications fonctionnelles &amp; techniques, TMA corrective/évolutive, support process Laminage et non-régression sur les halles J, K, EB1 et EB6.</li>
+              <li><strong>HOPPS GROUP / Colis Privé (3 mois)</strong> : Web Services C# en équipe de 3 (suivi/retours colis), intégration de l'API <strong>TrustPilot</strong> et notifications Colis Privé &amp; Colis Privé Store.</li>
+            </ul>
+          </section>
+
+          <!-- ISITEC & LIRIS -->
+          <section class="exp">
+            <div class="exp-head">
+              <div class="exp-role">Ingénieur Développeur IoT &amp; Logiciel · Chercheur CIFRE</div>
+              <div class="exp-date">Mars 2017 – Janv. 2021</div>
+            </div>
+            <div class="exp-company">ISITEC International &amp; Laboratoire LIRIS (Université Lyon 1) · Lyon &amp; Déploiements Europe</div>
+            <ul class="exp-list">
+              <li><strong>Logiciels industriels .NET (C#/VB.NET), C++ &amp; Android/PDA</strong> : gestion de chariots et meubles Pick-to-Light, guidage laser <strong>SPOTLED</strong> (DLL UDmx / RS232), configuration <strong>LIDAR / SICK</strong>, <strong>OCR</strong> caméras &amp; douchettes (Honeywell, Zebra, Newland) et benchmark .NET.</li>
+              <li><strong>Web Services (API REST, SOAP, JSON)</strong> : suivi de colis, affranchissement et téléchargement de signatures (UPS, La Poste Suisse, TBC Post).</li>
+              <li><strong>Systèmes embarqués &amp; déploiements terrain</strong> : Arduino, Raspberry Pi 3B+, ESP8266, M5Stack, bus CAN ; mises en service électromécaniques et formation clients sur sites internationaux.</li>
+              <li><strong>Recherche CIFRE (LIRIS)</strong> : méthodologie orientée services pour architectures IoT industrielles et bâtiments connectés (ontologies OWL/RDF, JenaOnto, API REST Digi-Key, Python/C++/.NET/Android).</li>
+            </ul>
+            <div class="exp-clients">
+              <strong>Clients majeurs :</strong> Safran, Faurecia (Montbéliard, Étupes), Toyota, La Poste (FR &amp; Suisse), UPS, RTE, TBC Post (Belgique) · Déploiements France, Belgique, Pays-Bas, Suède, Suisse &amp; Canada.
+            </div>
+          </section>
+
+          <!-- GREAH & Early R&D -->
+          <section class="exp">
+            <div class="exp-head">
+              <div class="exp-role">Projets &amp; Stages R&amp;D — Génie Électrique &amp; Systèmes Temps Réel</div>
+              <div class="exp-date">2013 – 2016</div>
+            </div>
+            <div class="exp-company">Laboratoire GREAH (Université du Havre) · SAMIR · ONEP</div>
+            <ul class="exp-list">
+              <li><strong>GREAH (2015–2016)</strong> : étude d'une machine synchrone à aimants permanents double étoile tolérante aux défauts et réalisation d'une interface de commande temps réel sur carte <strong>dSPACE</strong> (C, Matlab, Simulink, PSIM).</li>
+              <li><strong>SAMIR &amp; ONEP (2013–2014)</strong> : étude industrielle de corrosion d'un échangeur de chaleur (U36-E140) et supervision d'un parc éolien.</li>
+            </ul>
+          </section>
+        </main>
+
+        <!-- Sidebar Column -->
+        <aside class="side-col">
+          <!-- Distinctions -->
+          <div class="side-sec">
+            <div class="sec-title">Distinctions &amp; Recherche</div>
+            <div class="dist-card">
+              <strong>Global Industrie Award 2025</strong>
+              Eurexpo Lyon — Contributeur logiciel sur le profilomètre optique sans contact <em>PROFILO</em> (Marposs / STIL).
+            </div>
+            <div class="dist-card ieee">
+              <strong>Publication IEEE — IoTSMS 2020</strong>
+              <em>Methodological approach for creating an IoT manufacturing application</em> (A. Rahmouni et al., IEEE Xplore).
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="side-sec">
+            <div class="sec-title">Compétences Clés</div>
+
+            <div class="skill-cat">
+              <div class="skill-cat-title">Logiciel &amp; Interopérabilité</div>
+              <div class="chips">
+                <span class="chip accent">C# / .NET</span>
+                <span class="chip accent">C++</span>
+                <span class="chip accent">WPF</span>
+                <span class="chip accent">Lua</span>
+                <span class="chip">VB.NET</span>
+                <span class="chip">SWIG</span>
+                <span class="chip">P/Invoke</span>
+                <span class="chip">Marshalling</span>
+                <span class="chip">Python</span>
+                <span class="chip">Java / C</span>
+              </div>
+            </div>
+
+            <div class="skill-cat">
+              <div class="skill-cat-title">Instrumentation &amp; IoT</div>
+              <div class="chips">
+                <span class="chip accent">Optique Confocale</span>
+                <span class="chip">Scripts .dmc</span>
+                <span class="chip">LIDAR / OCR</span>
+                <span class="chip">DMX / RS232</span>
+                <span class="chip">Bus CAN</span>
+                <span class="chip">ESP8266 / M5Stack</span>
+                <span class="chip">Raspberry Pi / Arduino</span>
+                <span class="chip">Android / PDA</span>
+              </div>
+            </div>
+
+            <div class="skill-cat">
+              <div class="skill-cat-title">Web, Données &amp; Industrie</div>
+              <div class="chips">
+                <span class="chip accent">REST / SOAP / JSON</span>
+                <span class="chip">SQL / SQLite / Oracle</span>
+                <span class="chip">PHP / JS / Ajax</span>
+                <span class="chip">OWL / RDF</span>
+                <span class="chip">Docker / Linux</span>
+                <span class="chip">UML / BPMN</span>
+                <span class="chip">TMA / Non-régression</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="side-sec">
+            <div class="sec-title">Formation</div>
+            <div class="edu-item">
+              <div class="edu-year">2018 – 2021</div>
+              <div class="edu-deg">Recherche Doctorat CIFRE — IoT</div>
+              <div class="edu-school">Laboratoire LIRIS (Univ. Lyon 1) &amp; ISITEC</div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-year">2016 – 2017</div>
+              <div class="edu-deg">Master Informatique (CCI)</div>
+              <div class="edu-school">Université Claude Bernard Lyon 1</div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-year">2014 – 2016</div>
+              <div class="edu-deg">Master Systèmes Énergétiques Électriques</div>
+              <div class="edu-school">Université du Havre</div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-year">2010 – 2014</div>
+              <div class="edu-deg">Licence Génie Énergétique &amp; DEUST MIP</div>
+              <div class="edu-school">FST Mohammedia (Maroc)</div>
+            </div>
+          </div>
+
+          <!-- Languages -->
+          <div class="side-sec">
+            <div class="sec-title">Langues</div>
+            <div class="lang-grid">
+              <div class="lang-row"><strong>Français</strong><span>Bilingue</span></div>
+              <div class="lang-row"><strong>Anglais</strong><span>Courant &amp; Technique</span></div>
+              <div class="lang-row"><strong>Arabe</strong><span>Bilingue / Maternel</span></div>
+            </div>
+          </div>
+
+          <!-- Interests -->
+          <div class="side-sec">
+            <div class="sec-title">Centres d'intérêt</div>
+            <div class="interests">
+              <strong>Musique :</strong> Violon &amp; solfège · <strong>Sports :</strong> Tennis, Natation, Karaté, Kickboxing, Football · <strong>Esport</strong> · <strong>Engagement :</strong> Bénévolat Secours Catholique · <strong>Création vidéo</strong> (montage &amp; son).
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
