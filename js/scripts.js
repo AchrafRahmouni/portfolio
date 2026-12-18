@@ -200,20 +200,20 @@
       'nav.education': 'Education',
       'nav.contact': 'Contact',
       'hero.status': 'Open to senior software & industrial R&D opportunities',
-      'hero.role': 'Senior Software Engineer · C#/.NET, C++, Optical Metrology & IoT',
+      'hero.role': 'Senior C# / .NET Software Engineer · Optical Metrology & IoT',
       'hero.lead':
-        'With 8+ years of experience bridging industrial R&D, high-performance C++ / .NET software, and connected systems, I build mission-critical engineering applications — from chromatic confocal metrology (Global Industrie Award 2025) to international industrial deployments.',
+        'With 8+ years of experience in C# / .NET development (WPF, Web Services, C++ sensor interoperability via Marshalling / P/Invoke), I build mission-critical industrial software — from chromatic confocal metrology (Global Industrie Award 2025) to international deployments.',
       'hero.ctaContact': 'Get in touch',
       'hero.ctaProjects': 'Explore projects',
       'hero.ctaPrint': 'Download CV (PDF)',
       'hero.location': 'Aix-en-Provence, France (Hybrid / Relocation open)',
       'hero.current': 'STIL — Marposs Group (Optical Metrology)',
       'hero.phd': 'CIFRE R&D (LIRIS) · IEEE Published Author',
-      'kpi.expLabel': 'Industrial Software, C++/.NET & IoT',
+      'kpi.expLabel': 'C# / .NET Software Engineering, Industry & IoT',
       'kpi.awardTitle': 'GI Award 2025',
       'kpi.awardLabel': 'PROFILO System · Eurexpo Lyon (Marposs / STIL)',
       'kpi.ieeeLabel': 'IoTSMS International Conference (LIRIS)',
-      'kpi.stackLabel': 'Interop, Real-Time Acquisition & Embedded',
+      'kpi.stackLabel': 'C++ Interop (Marshalling / P/Invoke), Acquisition & Lua',
       'projects.eyebrow': 'Awards & Realizations',
       'projects.title': 'Featured Innovations & Engineering Projects',
       'projects.subtitle':
@@ -234,7 +234,7 @@
       'projects.gridTitle': 'Technical Projects Portfolio',
       'filter.all': 'All',
       'filter.metrology': 'Optical Metrology (STIL)',
-      'filter.interop': 'C++ / .NET & Industrial',
+      'filter.interop': 'C# / .NET & Industry',
       'filter.iot': 'IoT & Logistics',
       'p1.desc':
         'Surface metrology & profilometry software suite for STIL optical sensors: Lua scripting for automated profile/surface acquisition, sensor integration, and industrial production workflows.',
@@ -256,7 +256,7 @@
       'exp.title': 'Professional Experience',
       'exp.subtitle':
         'A progressive engineering career combining deep C++/.NET architecture, optical instrumentation, and international industrial deployments.',
-      'exp.stil.role': 'Software & Optical Metrology Engineer (C++ / C#.NET)',
+      'exp.stil.role': 'C# / .NET Software & Optical Metrology Engineer',
       'exp.stil.date': '2022 — Present',
       'exp.stil.summary':
         'Design and development of software suites, embedded interfaces, and high-speed SDKs for chromatic confocal non-contact optical sensors.',
@@ -317,7 +317,7 @@
       'int.esportDesc': 'Competitive strategy & team coordination.',
       'int.vol': 'Volunteering:',
       'int.volDesc': 'Event organization & food aid with Secours Catholique (Le Havre).',
-      'contact.title': 'Looking for a Senior C#/.NET, C++ or Industrial IoT Engineer?',
+      'contact.title': 'Looking for a Senior C# / .NET Software Engineer?',
       'contact.desc':
         'I am open to discussing permanent engineering roles, technical leadership opportunities, or ambitious R&D and industrial software projects.',
       'contact.emailBtn': 'Send an email',
