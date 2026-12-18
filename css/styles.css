@@ -667,6 +667,16 @@ button {
    Featured Distinctions (PROFILO Award + IEEE Publication)
    ========================================================================== */
 
+.hero-grid > *,
+.featured-award > *,
+.bento-grid > *,
+.skills-grid > *,
+.projects-grid > *,
+.kpi-strip > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .featured-award {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
@@ -678,6 +688,8 @@ button {
   box-shadow: var(--shadow-md);
   margin-bottom: 24px;
   align-items: center;
+  overflow: hidden;
+  overflow-wrap: break-word;
 }
 
 .award-badge {
@@ -693,6 +705,9 @@ button {
   font-weight: 700;
   letter-spacing: 0.02em;
   margin-bottom: 14px;
+  max-width: 100%;
+  flex-wrap: wrap;
+  line-height: 1.35;
 }
 
 .award-badge svg {
@@ -1493,7 +1508,22 @@ button {
   .ieee-card,
   .timeline-item,
   .contact-box {
-    padding: 22px 18px;
+    padding: 20px 16px;
+  }
+
+  .featured-award {
+    gap: 20px;
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .video-caption {
+    text-align: center;
+    max-width: 92%;
   }
 
   .projects-grid {

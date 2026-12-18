@@ -370,10 +370,34 @@
   }
 
   /* ========================================================================
-     10. Dynamic Year
+     10. Dynamic Year & GoatCounter Events (CV clicks + ?ref=entreprise)
      ======================================================================== */
   const yearEl = document.getElementById('currentYear');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
+
+  const trackEvent = (path, title) => {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path, title, event: true });
+    }
+  };
+
+  // Track custom recruiter links like ?ref=thales
+  const refParam = new URLSearchParams(window.location.search).get('ref');
+  if (refParam) {
+    const cleanRef = refParam.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+    if (cleanRef) {
+      window.addEventListener('load', () => {
+        setTimeout(() => trackEvent(`/ref/${cleanRef}`, `Visite recruteur : ${cleanRef}`), 800);
+      });
+    }
+  }
+
+  // Track CV PDF download clicks
+  document.querySelectorAll('a[href$=".pdf"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      trackEvent('/click/cv-pdf', 'Téléchargement CV PDF');
+    });
+  });
 })();
